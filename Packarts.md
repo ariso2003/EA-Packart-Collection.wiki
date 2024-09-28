@@ -13,6 +13,7 @@
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/burnout-paradise-ultimate-box-ps3-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/burnout-paradise-ultimate-box-x360-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/burnout-crash-psn-packart.jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/need-for-speed-2-gen-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/need-for-speed-3-hot-pursuit-gen-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/need-for-speed-porsche-unleashed-gen-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/nfs-hot-pursuit-2-gen-packart.jpg)
