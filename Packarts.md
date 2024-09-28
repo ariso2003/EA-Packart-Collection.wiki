@@ -1,3 +1,4 @@
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/burnout-takedown-ps2-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/burnout-dominator-ps2-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/burnout-dominator-psp-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/burnout-legends-psp-packart.jpg)
