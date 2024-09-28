@@ -73,6 +73,6 @@ https://media.contentapi.ea.com/content/dam/gin/common/packart/need-for-speed-un
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/nfs-gen-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/nfs-ps4-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/nfs-xbox-one-packart.jpg)
-![](https://media.contentapi.ea.com/content/dam/gin/common/packart/need-for-speed-payback-xbox-one-packart.jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/need-for-speed-payback-ps4-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/need-for-speed-payback-xbox-one-packart.jpg)
 
