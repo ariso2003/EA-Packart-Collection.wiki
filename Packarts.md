@@ -91,6 +91,7 @@ https://media.contentapi.ea.com/content/dam/gin/common/packart/need-for-speed-un
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/alice-madness-returns-ps3-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/alicemrpc.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/army-of-two-ps3-packart.jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/alice-madenss-returns-xbox-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/army-of-two-40th-day-ps3-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/army-of-two-40th-day-x360-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/army-of-two-40th-day-psp-packart.jpg)
