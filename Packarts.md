@@ -106,11 +106,11 @@ https://media.contentapi.ea.com/content/dam/gin/common/packart/need-for-speed-un
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/bf-bad-company-2-pc.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/bf-bad-company-2-ps3.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/bf-bad-company-2-x360.jpg)
+https://media.contentapi.ea.com/content/dam/gin/common/packart/bf-1943-ps3.jpg
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/bf3-pc.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/battlefield2-pc.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/bf3-ps3.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/bf3-xbox-360.jpg)
-https://media.contentapi.ea.com/content/dam/gin/common/packart/bf-1943-ps3.jpg
 https://media.contentapi.ea.com/content/dam/gin/common/packart/crysis-1-gen-packart.jpg
 https://media.contentapi.ea.com/content/dam/gin/common/packart/crysis-1-ps3-packart.jpg
 https://media.contentapi.ea.com/content/dam/gin/common/packart/crysis-1-x360-packart.jpg
