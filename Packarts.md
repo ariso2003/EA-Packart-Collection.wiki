@@ -102,7 +102,7 @@ https://media.contentapi.ea.com/content/dam/gin/common/packart/need-for-speed-un
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/black-ps2-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/bulletstorm-ps3-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/bulletstorm-x360-packart.jpg)
-![](https://media.contentapi.ea.com/content/dam/gin/common/packart/bf-1943-ps3.jpg)
+https://media.contentapi.ea.com/content/dam/gin/common/packart/bf-1943-ps3.jpg
 https://media.contentapi.ea.com/content/dam/gin/common/packart/crysis-1-gen-packart.jpg
 https://media.contentapi.ea.com/content/dam/gin/common/packart/crysis-1-ps3-packart.jpg
 https://media.contentapi.ea.com/content/dam/gin/common/packart/crysis-1-x360-packart.jpg
