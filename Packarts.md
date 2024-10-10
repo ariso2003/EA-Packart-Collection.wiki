@@ -163,7 +163,7 @@ https://media.contentapi.ea.com/content/dam/gin/common/packart/crysis-3-x360-pac
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-08-psp-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-08-xbox-360-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-08-nds-packart.jpg)
-![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-street-3-psp-packart.jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-street-3-ps3-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-09-gen-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-09-ps2-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-09-xbox-360-packart.jpg)
