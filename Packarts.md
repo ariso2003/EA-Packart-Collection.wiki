@@ -132,7 +132,7 @@ https://media.contentapi.ea.com/content/dam/gin/common/packart/crysis-3-ps3-pack
 https://media.contentapi.ea.com/content/dam/gin/common/packart/crysis-3-x360-packart.jpg
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/def-jam-vendetta-ps2-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/def-jam-fight-for-ny-ps2-packart.jpg)
-![]https://media.contentapi.ea.com/content/dam/gin/common/packart/def-jam-icon-ps3-packart.jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/def-jam-icon-ps3-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/def-jam-icon-xbox-360-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-2001-ps2-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-soccer-2002-gen-packart.jpg)
