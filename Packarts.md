@@ -175,6 +175,8 @@ https://media.contentapi.ea.com/content/dam/gin/common/packart/crysis-3-x360-pac
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-10-ps3-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-10-xbox-360-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/ifa-10-nds-packart.jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/2010-fifa-world-cup-south-africa-ps3-packart.jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/2010-fifa-world-cup-south-africa-psp-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-11-gen-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-11-ps2-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-11-ps3-packart.jpg)
