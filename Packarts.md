@@ -131,6 +131,7 @@ https://media.contentapi.ea.com/content/dam/gin/common/packart/crysis-3-gen-pack
 https://media.contentapi.ea.com/content/dam/gin/common/packart/crysis-3-ps3-packart.jpg
 https://media.contentapi.ea.com/content/dam/gin/common/packart/crysis-3-x360-packart.jpg
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/def-jam-vendetta-ps2-packart.jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/def-jam-fight-for-ny-ps2-packart.jpg)
 
 
 
