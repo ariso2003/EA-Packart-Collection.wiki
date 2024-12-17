@@ -136,7 +136,6 @@ https://media.contentapi.ea.com/content/dam/gin/common/packart/crysis-3-x360-pac
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/command-and-conquer-generals-gen-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/command-and-conquer-generals-zero-hour-gen-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/command-and-conquer-3-tiberium-wars-gen-packart.jpg)
-![](https://media.contentapi.ea.com/content/dam/gin/common/packart/command-and-conquer-3-tiberium-wars-gen-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart//command-and-conquer-3-kanes-wrath-gen-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/command-and-conquer-red-alert-3-gen-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/command-and-conquer-red-alert-3-uprising-gen-packart.jpg)
