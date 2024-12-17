@@ -130,11 +130,11 @@ https://media.contentapi.ea.com/content/dam/gin/common/packart/crysis-2-x360-pac
 https://media.contentapi.ea.com/content/dam/gin/common/packart/crysis-3-gen-packart.jpg
 https://media.contentapi.ea.com/content/dam/gin/common/packart/crysis-3-ps3-packart.jpg
 https://media.contentapi.ea.com/content/dam/gin/common/packart/crysis-3-x360-packart.jpg
-https://media.contentapi.ea.com/content/dam/gin/common/packart/command-and-conquer-red-alert-2-gen-packart.jpg
-https://media.contentapi.ea.com/content/dam/gin/common/packart/command-and-conquer-red-alert-2-yuris-revenge-gen-packart.jpg
-https://media.contentapi.ea.com/content/dam/gin/common/packart/command-and-conquer-renegade-gen-packart.jpg
-https://media.contentapi.ea.com/content/dam/gin/common/packart/command-and-conquer-generals-gen-packart.jpg
-https://media.contentapi.ea.com/content/dam/gin/common/packart/command-and-conquer-generals-zero-hour-gen-packart.jpg
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/command-and-conquer-red-alert-2-gen-packart.jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/command-and-conquer-red-alert-2-yuris-revenge-gen-packart.jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/command-and-conquer-renegade-gen-packart.jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/command-and-conquer-generals-gen-packart.jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/command-and-conquer-generals-zero-hour-gen-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/def-jam-vendetta-ps2-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/def-jam-fight-for-ny-ps2-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/def-jam-icon-ps3-packart.jpg)
