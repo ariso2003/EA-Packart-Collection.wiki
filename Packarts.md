@@ -178,6 +178,7 @@ https://media.contentapi.ea.com/content/dam/gin/common/packart/dead-space-3-ps3-
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/dragon-age-origins-ps3.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/dragon-age-origins-xbox.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/dragon-age-origins-deluxe-edition-gen-packart.jpg)
+
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/drome-racers-gen-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/drome-racers-ps2-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-2001-ps2-packart.jpg)
