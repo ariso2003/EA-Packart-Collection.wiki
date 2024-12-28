@@ -156,6 +156,9 @@ https://media.contentapi.ea.com/content/dam/gin/common/packart/crysis-3-x360-pac
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/def-jam-fight-for-ny-ps2-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/def-jam-icon-ps3-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/def-jam-icon-xbox-360-packart.jpg)
+https://media.contentapi.ea.com/content/dam/gin/common/packart/dantes-inferno-x360-packart.jpg
+https://media.contentapi.ea.com/content/dam/gin/common/packart/dantes-inferno-ps3-packart.jpg
+https://media.contentapi.ea.com/content/dam/gin/common/packart/dantes-inferno-psp-packart.jpg
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-2001-ps2-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-soccer-2002-gen-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-soccer-2002-ps2-packart.jpg)
