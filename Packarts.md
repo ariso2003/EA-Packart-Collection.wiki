@@ -124,6 +124,7 @@ https://media.contentapi.ea.com/content/dam/gin/common/packart/bf-1943-ps3.jpg
 https://media.contentapi.ea.com/content/dam/gin/common/packart/crysis-1-gen-packart.jpg
 https://media.contentapi.ea.com/content/dam/gin/common/packart/crysis-1-ps3-packart.jpg
 https://media.contentapi.ea.com/content/dam/gin/common/packart/crysis-1-x360-packart.jpg
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/crysis-special-edition-gen-packart.jpg)
 https://media.contentapi.ea.com/content/dam/gin/common/packart/crysis-2-gen-packart.jpg
 https://media.contentapi.ea.com/content/dam/gin/common/packart/crysis-2-ps3-packart.jpg
 https://media.contentapi.ea.com/content/dam/gin/common/packart/crysis-2-x360-packart.jpg
