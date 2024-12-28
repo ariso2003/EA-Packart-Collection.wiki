@@ -162,7 +162,7 @@ https://media.contentapi.ea.com/content/dam/gin/common/packart/dantes-inferno-ps
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/darkspore-gen-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/deathspank-gen-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/deathspank-thongs-of-virtue-gen-packart.jpg)
-![](https://media.contentapi.ea.com/content/dam/gin/common/packart/dead-space-2-gen-packart.png)
+https://media.contentapi.ea.com/content/dam/gin/common/packart/dead-space-2-gen-packart.png
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-2001-ps2-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-soccer-2002-gen-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-soccer-2002-ps2-packart.jpg)
