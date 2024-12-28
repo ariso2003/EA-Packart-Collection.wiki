@@ -141,6 +141,8 @@ https://media.contentapi.ea.com/content/dam/gin/common/packart/crysis-3-x360-pac
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/command-and-conquer-3-tiberium-wars-xbox-360-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart//command-and-conquer-3-kanes-wrath-gen-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/command-and-conquer-red-alert-3-gen-packart.jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/command-and-conquer-red-alert-3-ps3-packart.jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/command-and-conquer-red-alert-3-xbox-360-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/command-and-conquer-red-alert-3-uprising-gen-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/command-and-conquer-4-tiberian-twilight-gen-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/command-and-conquer-remastered-generic-packart.jpg)
