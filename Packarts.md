@@ -146,6 +146,7 @@ https://media.contentapi.ea.com/content/dam/gin/common/packart/crysis-3-x360-pac
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/cricket-2005-gen-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/cricket-2005-ps2-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/cricket-2007-gen-packart.jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/celebrity-sports-showdown-wii-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/def-jam-vendetta-ps2-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/def-jam-fight-for-ny-ps2-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/def-jam-icon-ps3-packart.jpg)
