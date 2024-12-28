@@ -172,6 +172,12 @@ https://media.contentapi.ea.com/content/dam/gin/common/packart/dead-space-2-ps3-
 https://media.contentapi.ea.com/content/dam/gin/common/packart/dead-space-3-gen-packart.png
 https://media.contentapi.ea.com/content/dam/gin/common/packart/dead-space-3-x360-packart.png
 https://media.contentapi.ea.com/content/dam/gin/common/packart/dead-space-3-ps3-packart.png
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/dragn2pc.jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/dragn2-ps3.jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/dragon-age-origins-pc.jpg
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/dragon-age-origins-ps3.jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/dragon-age-origins-xbox.jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/dragon-age-origins-deluxe-edition-gen-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-2001-ps2-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-soccer-2002-gen-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-soccer-2002-ps2-packart.jpg)
