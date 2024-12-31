@@ -189,6 +189,7 @@ https://media.contentapi.ea.com/content/dam/gin/common/packart/dead-space-3-ps3-
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-soccer-2002-gen-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-soccer-2002-ps2-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-soccer-2002-xbox-packart.jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-soccer-2002-gamecube-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-03-gen-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-03-ps2-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-03-xbox-packart.jpg)
