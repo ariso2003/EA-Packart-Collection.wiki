@@ -29,7 +29,7 @@ https://media.contentapi.ea.com/content/dam/gin/common/packart/need-for-speed-un
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/need-for-speed-underground-2-nds-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/need-for-speed-underground-rivals-psp-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/nfs-most-wanted-2005-gen-packart.jpg)
-![](https://media.contentapi.ea.com/content/dam/gin/common/packart/nfs-most-wanted-2005-ps2-packart.png)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/need-for-speed-most-wanted-2005-ps2-packart.png)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/nfs-most-wanted-2005-xbox-360-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/need-for-speed-most-wanted-2005-black-edition-ps2-packart.png)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/need-for-speed-most-wanted-5-1-0-psp-packart.jpg)
