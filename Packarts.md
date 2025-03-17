@@ -259,6 +259,12 @@ https://media.contentapi.ea.com/content/dam/gin/common/packart/dead-space-3-ps3-
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-16-ps3-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-17-ps3-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-18-ps3-packart.jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/simcity-2000-gen-packart.jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/simcity-3000-gen-packart.jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/simcity-4-rush-hour-gen-packart.jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/simcity-societies-gen-packart.jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/simcity-creator-wii-packart.jpg)
+
 
 
 
