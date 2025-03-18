@@ -268,9 +268,9 @@ https://media.contentapi.ea.com/content/dam/gin/common/packart/simcity-3000-gen-
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/the-urbz-sims-in-the-city-xbox-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/the-urbz-sims-in-the-city-nds-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/the-sims-2-university-gen-packart.jpg)
-![](https://media.contentapi.ea.com/content/dam/gin/common/packart/the-sims-2-nightlife-gen-packart.jpg)
-![](https://media.contentapi.ea.com/content/dam/gin/common/packart/the-sims-2-open-for-business-gen-packart.jpg)
-![](htpps://media.contentapi.ea.com/content/dam/gin/common/packart/the-sims-2-pets-gen-packart.jpg)
+https://media.contentapi.ea.com/content/dam/gin/common/packart/the-sims-2-nightlife-gen-packart.jpg
+https://media.contentapi.ea.com/content/dam/gin/common/packart/the-sims-2-open-for-business-gen-packart.jpg
+htpps://media.contentapi.ea.com/content/dam/gin/common/packart/the-sims-2-pets-gen-packart.jpg
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/the-sims-2-seasons-gen-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/the-sims-2-freetime-gen-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/the-sims-2-glamour-life-stuff-gen-packart.jpg)
