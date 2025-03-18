@@ -275,8 +275,8 @@ https://media.contentapi.ea.com/content/dam/gin/common/packart/the-sims-2-pets-g
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/the-sims-2-freetime-gen-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/the-sims-2-glamour-life-stuff-gen-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/the-sims-2-teen-style-stuff-gen-packart.jpg)
-![](https://media.contentapi.ea.com/content/dam/gin/common/packart/the-sims-2-kitchen-and-bath-interior-design-stuff-gen-packart.jpg)
-![](https://media.contentapi.ea.com/content/dam/gin/common/packart/the-sims-2-holiday-edition-gen-packart.jpg)
+https://media.contentapi.ea.com/content/dam/gin/common/packart/the-sims-2-kitchen-and-bath-interior-design-stuff-gen-packart.jpg
+https://media.contentapi.ea.com/content/dam/gin/common/packart/the-sims-2-holiday-edition-gen-packart.jpg
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/mysims-gen-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/mysims-wii-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/mysims-nds-packart.jpg)
