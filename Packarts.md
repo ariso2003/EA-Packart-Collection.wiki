@@ -340,6 +340,8 @@ https://media.contentapi.ea.com/content/dam/gin/common/packart/simcity-3000-gen-
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/the-urbz-sims-in-the-city-ps2-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/the-urbz-sims-in-the-city-xbox-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/the-urbz-sims-in-the-city-nds-packart.jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/the-sims-makin-magic-gen-packart.jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/the-sims-pet-stories-gen-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/the-sims-2-university-gen-packart.jpg)
 https://media.contentapi.ea.com/content/dam/gin/common/packart/the-sims-2-nightlife-gen-packart.jpg
 https://media.contentapi.ea.com/content/dam/gin/common/packart/the-sims-2-open-for-business-gen-packart.jpg
@@ -348,7 +350,7 @@ https://media.contentapi.ea.com/content/dam/gin/common/packart/the-sims-2-pets-g
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/the-sims-2-freetime-gen-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/the-sims-2-glamour-life-stuff-gen-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/the-sims-2-teen-style-stuff-gen-packart.jpg)
-https://media.contentapi.ea.com/content/dam/gin/common/packart/the-sims-2-kitchen-and-bath-interior-design-stuff-gen-packart.jpg
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/the-sims-2-kitchen-and-bath-interior-design-stuff-gen-packart.jpg
 https://media.contentapi.ea.com/content/dam/gin/common/packart/the-sims-2-holiday-edition-gen-packart.jpg
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/mysims-gen-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/mysims-wii-packart.jpg)
