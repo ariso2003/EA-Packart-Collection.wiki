@@ -367,6 +367,16 @@ https://media.contentapi.ea.com/content/dam/gin/common/packart/dead-space-3-ps3-
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-16-ps3-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-17-ps3-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-18-ps3-packart.jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fight-night-ps2-packart.jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fight-night-round-2-ps2-packart.jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fight-night-round-3-ps2-packart.jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fight-night-round-3-ps3-packart.jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fight-night-round-3-psp-packart.jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fight-night-round-4-ps3-packart.jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fight-night-round-4-xbox-360-packart.jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fight-night-champion-ps3-packart.jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fight-night-champion-xbox-360-packart.jpg
+
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/simcity-2000-gen-packart.jpg)
 https://media.contentapi.ea.com/content/dam/gin/common/packart/simcity-3000-gen-packart.jpg
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/simcity-4-rush-hour-gen-packart.jpg)
