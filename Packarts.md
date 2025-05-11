@@ -281,6 +281,7 @@ https://media.contentapi.ea.com/content/dam/gin/common/packart/dead-space-2-gen-
 https://media.contentapi.ea.com/content/dam/gin/common/packart/dead-space-2-x360-packart.png
 https://media.contentapi.ea.com/content/dam/gin/common/packart/dead-space-2-ps3-packart.png
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/dead-space-ignition-psn-packart.png)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/dead-space-ignition-xbl-packart.jpg)
 https://media.contentapi.ea.com/content/dam/gin/common/packart/dead-space-3-gen-packart.png
 https://media.contentapi.ea.com/content/dam/gin/common/packart/dead-space-3-x360-packart.png
 https://media.contentapi.ea.com/content/dam/gin/common/packart/dead-space-3-ps3-packart.png
