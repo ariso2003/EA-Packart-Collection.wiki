@@ -322,6 +322,7 @@ https://media.contentapi.ea.com/content/dam/gin/common/packart/dead-space-3-ps3-
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-07-nds-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-08-gen-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-08-ps2-packart.jpg)
+https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-08-ps3-packart.jpg
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-08-psp-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-08-xbox-360-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-08-nds-packart.jpg)
