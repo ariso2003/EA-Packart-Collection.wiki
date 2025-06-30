@@ -193,6 +193,8 @@ https://media.contentapi.ea.com/content/dam/gin/common/packart/need-for-speed-un
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/ncaa-football-13-x360-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/ncaa-football-14-ps3-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/ncaa-football-14-x360-packart.jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/mma-xbox-360-packart.jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/mma-ps3-packart.jpg)
 
 
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/american-mcgees-alice-gen-packart.jpg)
