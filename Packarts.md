@@ -42,7 +42,7 @@ https://media.contentapi.ea.com/content/dam/gin/common/packart/need-for-speed-un
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/nfs-carbon-ps2-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/nfs-carbon-ps3-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/nfs-carbon-xbox-360-packart.jpg)
-![](https://media.contentapi.ea.com/content/dam/gin/common/packart/nfs-carbon-xbox-wii-packart.jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/nfs-carbon-wii-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/nfs-carbon-ce-gen-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/nfs-carbon-otc-psp-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/nfs-carbon-otc-ds-packart.jpg)
@@ -301,7 +301,7 @@ https://media.contentapi.ea.com/content/dam/gin/common/packart/dead-space-3-x360
 https://media.contentapi.ea.com/content/dam/gin/common/packart/dead-space-3-ps3-packart.png
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/dragn2pc.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/dragn2-ps3.jpg)
-![](https://media.contentapi.ea.com/content/dam/gin/common/packart/dragon-age-origins-pc.jpg
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/dragon-age-origins-pc.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/dragon-age-origins-ps3.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/dragon-age-origins-xbox.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/dragon-age-origins-deluxe-edition-gen-packart.jpg)
@@ -382,8 +382,7 @@ https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-08-ps3-packa
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-15-wii-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-15-3ds-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-16-ps3-packart.jpg)
-![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-17-ps3-packart.jpg)
-![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-18-ps3-packart.jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-17-ps3-packart.jpg
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fight-night-ps2-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fight-night-round-2-ps2-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fight-night-round-3-ps2-packart.jpg)
@@ -392,7 +391,7 @@ https://media.contentapi.ea.com/content/dam/gin/common/packart/fifa-08-ps3-packa
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fight-night-round-4-ps3-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fight-night-round-4-xbox-360-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fight-night-champion-ps3-packart.jpg)
-![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fight-night-champion-xbox-360-packart.jpg
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/fight-night-champion-xbox-360-packart.jpg)
 
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/simcity-2000-gen-packart.jpg)
 https://media.contentapi.ea.com/content/dam/gin/common/packart/simcity-3000-gen-packart.jpg
@@ -412,7 +411,7 @@ https://media.contentapi.ea.com/content/dam/gin/common/packart/the-sims-2-pets-g
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/the-sims-2-freetime-gen-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/the-sims-2-glamour-life-stuff-gen-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/the-sims-2-teen-style-stuff-gen-packart.jpg)
-![](https://media.contentapi.ea.com/content/dam/gin/common/packart/the-sims-2-kitchen-and-bath-interior-design-stuff-gen-packart.jpg
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/the-sims-2-kitchen-and-bath-interior-design-stuff-gen-packart.jpg)
 https://media.contentapi.ea.com/content/dam/gin/common/packart/the-sims-2-holiday-edition-gen-packart.jpg
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/mysims-gen-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/mysims-wii-packart.jpg)
@@ -420,7 +419,7 @@ https://media.contentapi.ea.com/content/dam/gin/common/packart/the-sims-2-holida
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/mysims-kingdom-wii-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/mysims-kingdom-nds-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/mysims-party-wii-packart.jpg)
-![](vhttps://media.contentapi.ea.com/content/dam/gin/common/packart/mysims-party-nds-packart.jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/mysims-party-nds-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/mysims-racing-wii-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/mysims-racing-nds-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/mysims-agents-wii-packart.jpg)
@@ -494,12 +493,12 @@ https://media.contentapi.ea.com/content/dam/gin/common/packart/the-sims-2-holida
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/tiger-woods-pga-tour-10-ps2-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/tiger-woods-pga-tour-10-ps3-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/tiger-woods-pga-tour-10-xbox-360-packart.jpg)
-![](https://media.contentapi.ea.com/content/dam/gin/common/packart/tiger-woods-pga-tour-10-wii-packart.jpg
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/tiger-woods-pga-tour-10-wii-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/tiger-woods-pga-tour-11-ps3-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/tiger-woods-pga-tour-11-xbox-360-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/tiger-woods-pga-tour-11-wii-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/tiger-woods-pga-tour-13-ps3-packart.jpg)
-![](https://media.contentapi.ea.com/content/dam/gin/common/packart/tiger-woods-pga-tour-13-xbox-360-packart).jpg)
+![](https://media.contentapi.ea.com/content/dam/gin/common/packart/tiger-woods-pga-tour-13-xbox-360-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/tiger-woods-pga-tour-14-ps3-packart.jpg)
 ![](https://media.contentapi.ea.com/content/dam/gin/common/packart/tiger-woods-pga-tour-14-xbox-360-packart.jpg)
 
